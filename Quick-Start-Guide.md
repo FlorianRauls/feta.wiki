@@ -6,6 +6,16 @@ nimble install feta
 ```
 
 After the installation process is finished, you might need to take extra steps, to use all available functionalities of the FETA language. Since FETA be used as an interface to send e-mails or to load spreadsheets from [[Google Sheets| https://www.google.com/sheets/about/]], some credentials have to be entered, to use these functionalities.
+## E-Mail
+
+## Google Sheets
+
 # Basics
 FETA is a domain-specific language, embedded in the Nim programming language. This means, that the FETA language is an interface for an office automation library. Both the interface and the library are written in Nim and are therefore subsets of the Nim programming language.
+This is a list of all FETA-statements and what functionality they are interfacing:
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
 # Examples
