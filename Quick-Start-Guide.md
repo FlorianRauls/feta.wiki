@@ -56,6 +56,7 @@ spreadsheet.REMOVEROW:
     ...
     IndexN
 ```
+Removes all rows, given by index, from the spreadsheet.
 
 ```
 spreadsheet.LENGTH
@@ -86,4 +87,10 @@ spreadsheet.RENAMECOLUMN:
         newName
 ```
 Renames the column stated under FROM, to the value under TO.
+
+```
+FROM_PROC:
+    generic_proc() : SpreadSheet
+```
+Creates a new SpreadSheet from the generic proc. The proc can be given in the form of a passed proc(), or of a code block, which at some point returns a SpreadSheet-object. This functionality is especially useful, when working in server environments, where dynamic outputs are needed.
 # Examples
