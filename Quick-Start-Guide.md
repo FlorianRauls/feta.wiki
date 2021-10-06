@@ -161,4 +161,16 @@ ADDVIEW:
 ADDFORM:
 ```
 
+```
+SENDMAIL:
+    TO:
+       emailAddress
+    TEXT:
+       text
+    SUBJECT:
+       subjectText
+    ATTACHEMENT:
+       path_to_file
+```
+
 # Examples
