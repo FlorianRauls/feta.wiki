@@ -22,4 +22,10 @@ Creates a new Row-object with n values. Values will be interpreted automatically
 
 Pretty-prints the given spreadsheet to console 
 
+
+<code>CREATE_SPREADSHEET:
+    Row1
+    ...
+    RowN
+</code>
 # Examples
