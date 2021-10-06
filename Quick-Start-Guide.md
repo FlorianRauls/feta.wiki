@@ -13,9 +13,9 @@ After the installation process is finished, you might need to take extra steps, 
 # Basics
 FETA is a domain-specific language, embedded in the Nim programming language. This means, that the FETA language is an interface for an office automation library. Both the interface and the library are written in Nim and are therefore subsets of the Nim programming language.
 This is a list of all FETA-statements and what functionality they are interfacing:
-| First Header  | Second Header |
+| Statement  | Functionality |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
+| `Value1 | Value2 | Value2... | ValueN`  | Creates a new Row-object with n values. Values will be interpreted automatically and be saved as Cell-objects in the new Row.  |
 | Content Cell  | Content Cell  |
 
 # Examples
