@@ -16,8 +16,15 @@ This is a list of all FETA-statements and what functionality they are interfacin
 ```
  Value1 | Value2 | ValueN
 ```
-
 Creates a new Row-object with n values. Values will be interpreted automatically and be saved as Cell-objects in the new Row.
+
+```
+row.INSERT:
+    value1
+    ...
+    valueN
+```
+Appends all n values to the end of the row.
 
 ```
 SHOW spreadsheet
@@ -50,5 +57,33 @@ spreadsheet.REMOVEROW:
     IndexN
 ```
 
-Removes all the given rows from the spreadsheet.
+```
+spreadsheet.LENGTH
+```
+Returns the number of rows of the spreadsheet.
+
+```
+spreadsheet.ADDCOLUMN:
+    row1
+    ...
+    rowN
+```
+Interprets all given row-objects as columns, and adds these columns to the spreadsheet.
+
+```
+spreadsheet.REMOVECOLUMN:
+    name1
+    ...
+    nameN
+```
+Removes all columns, which names are given, from the spreadsheet.
+
+```
+spreadsheet.RENAMECOLUMN:
+    FROM:
+         old_name
+    TO:
+        newName
+```
+Renames the column stated under FROM, to the value under TO.
 # Examples
