@@ -13,12 +13,15 @@ After the installation process is finished, you might need to take extra steps, 
 # Basics
 FETA is a domain-specific language, embedded in the Nim programming language. This means, that the FETA language is an interface for an office automation library. Both the interface and the library are written in Nim and are therefore subsets of the Nim programming language.
 This is a list of all FETA-statements and what functionality they are interfacing:
-
- `Value1 | Value2 | ValueN`
+```
+ Value1 | Value2 | ValueN
+```
 
 Creates a new Row-object with n values. Values will be interpreted automatically and be saved as Cell-objects in the new Row.
 
-`SHOW spreadsheet` 
+```
+SHOW spreadsheet
+```
 
 Pretty-prints the given spreadsheet to console 
 
