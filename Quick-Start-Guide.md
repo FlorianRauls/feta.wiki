@@ -16,7 +16,10 @@ This is a list of all FETA-statements and what functionality they are interfacin
 
  `Value1 | Value2 | ValueN`
 
-creates a new Row-object with n values. Values will be interpreted automatically and be saved as Cell-objects in the new Row.
-`SHOW spreadsheet` Pretty-prints the given spreadsheet to console 
+Creates a new Row-object with n values. Values will be interpreted automatically and be saved as Cell-objects in the new Row.
+
+`SHOW spreadsheet` 
+
+Pretty-prints the given spreadsheet to console 
 
 # Examples
