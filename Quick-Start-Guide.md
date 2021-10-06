@@ -93,13 +93,72 @@ FROM_PROC:
     generic_proc() : SpreadSheet
 ```
 
-
+Creates a new SpreadSheet from the generic proc. The proc can be given in the form of a passed proc(), or of a code block, which at some point returns a SpreadSheet-object. This functionality is especially useful, when working in server environments, where dynamic outputs are needed.
 
 ```
 LOAD:
     __META-API__:
        meta_api_argument
 ```
+```
+SAVE:
+    __META-API__:
+       meta_api_argument
+```
 
+Load or save through the meta-API. Possible formats are:
+* CSV
+* HTML
+* GoogleSheets
+* JSON
+
+Planned but not yet implemented:
+* Excel
+* XML
+* OpenDocument
+
+__META-API__ has to be substituted by the corresponding format name.
+
+```
+spreadsheet.JOIN:
+    spreadsheet1
+    ...
+    spreadsheetN
+    ON:
+       column_name
+
+```
+Executes a left-join of all given spreadsheets on the given column on the spreadsheet.
+
+
+```
+spreadsheet.VIEW:
+    ROWS:
+        index1
+        ....
+        indexN
+    COLUMNS:
+       name1
+       ...
+       nameN
+```
+Creates view of spreadsheet, based on the given rows and columns.
+
+```
+spreadsheet.UPDATE(viewOfSpreadsheet, column)
+```
+
+```
+ONSERVER:
+    generic_code
+```
+
+```
+ADDVIEW:
+```
+
+```
+ADDFORM:
+```
 
 # Examples
