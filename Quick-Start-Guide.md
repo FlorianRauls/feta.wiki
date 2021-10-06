@@ -15,7 +15,7 @@ FETA is a domain-specific language, embedded in the Nim programming language. Th
 This is a list of all FETA-statements and what functionality they are interfacing:
 | Statement  | Functionality |
 | ------------- | ------------- |
-| `Value1 | Value2 | Value2... | ValueN`  | Creates a new Row-object with n values. Values will be interpreted automatically and be saved as Cell-objects in the new Row.  |
+| `Value1 \| Value2 \| Value2... \| ValueN`  | Creates a new Row-object with n values. Values will be interpreted automatically and be saved as Cell-objects in the new Row.  |
 | Content Cell  | Content Cell  |
 
 # Examples
