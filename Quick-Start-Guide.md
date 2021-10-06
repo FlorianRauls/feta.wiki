@@ -29,4 +29,23 @@ CREATE_SPREADSHEET:
     ...
     RowN
 ```
+Creates a new Spreadsheet from the given rows. The first given row will automatically be interpreted as the header of the new spreadsheet.
+
+```
+spreadsheet.ADDROW:
+    Row1
+    ...
+    RowN
+```
+
+Appends all the given rows to the spreadsheet.
+
+```
+spreadsheet.REMOVEROW:
+    Index1
+    ...
+    IndexN
+```
+
+Removes all the given rows from the spreadsheet.
 # Examples
