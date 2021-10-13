@@ -25,7 +25,24 @@ var smtpServerPort* = "" ## Port of SMT-server you are using
 ```
 
 Do be careful, that your information is stored in plain text. Keep this file save!
+
+
 ## Google Sheets
+1. Go to [[Google Cloud Platform | https://console.cloud.google.com/ ]]
+2. Go to the top bar and create a new project
+3. Name your project 
+4. Click inside the new project on the plus sign which reads "Enable APIS and Services"
+5. Search for "Google Sheets"
+6. Enable the Google Sheets API
+7. Back at the overview click on "Credentials"
+8. Click the plus that reads "Create Credentials"
+9. Create a new service account
+10. Click on the service account and open the tab "Keys"
+11. Create a new JSON-key
+12. Move the downloaded file to ```console ~/.nimble/pkgs/feta-CURRENTVERSION/feta/files/```
+13. Enter the filename under ```console ~/.nimble/pkgs/feta-CURRENTVERSION/feta/files/userData.nim```
+
+The DSL should now have access to Google Sheets. 
 
 # Basics
 FETA is a domain-specific language, embedded in the Nim programming language. This means, that the FETA language is an interface for an office automation library. Both the interface and the library are written in Nim and are therefore subsets of the Nim programming language.
