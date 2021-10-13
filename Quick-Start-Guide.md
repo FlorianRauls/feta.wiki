@@ -1,6 +1,6 @@
 # Installation
 1. Install the Nim programming language to your machine. Further information are provided on the [[official Nim installation site. | https://nim-lang.org/install.html]]
-2. Install FETA via the [[Nimble package manager. | https://github.com/nim-lang/nimble#installation]] Nimble is installed automatically for any Nim version after 0.15.0. To install FETA use the following command:
+2. Install FETA via the [[Nimble package manager. | https://github.com/nim-lang/nimble#installation]] Nimble is installed automatically for any Nim version after 0.15.0. To install FETA can use the following command:
 ```console
 nimble install feta
 ```
