@@ -5,9 +5,10 @@
 nimble install feta
 ```
 
-After the installation process is finished, you might need to take extra steps, to use all available functionalities of the FETA language. Since FETA be used as an interface to send e-mails or to load spreadsheets from [[Google Sheets| https://www.google.com/sheets/about/]], some credentials have to be entered, to use these functionalities.
-## E-Mail
+3. (Optional) After the installation process is finished, you might need to take extra steps, to use all available functionalities of the FETA language. Since FETA be used as an interface to send e-mails or to load spreadsheets from [[Google Sheets| https://www.google.com/sheets/about/]], some credentials have to be entered, to use these functionalities.
 
+## E-Mail
+For using email functionality open up ```console userData.nim``` at the installation location for your feta installation. If you used nimble, this would be ```console ~/.nimble/pkgs/feta-CURRENTVERSION/feta/files/userData.nim``` under most linux distributions.
 ## Google Sheets
 
 # Basics
