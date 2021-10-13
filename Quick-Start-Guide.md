@@ -13,8 +13,9 @@ You need a functioning SMTP-server to send emails via FETA. E.g., gmail allows s
 
 ### Experimental
 Run ```console nim c -r ~/.nimble/pkgs/feta-CURRENTVERSION/setup.nim```. This walks you through the setup process.
+
 ### Conventional
-For using email functionality open up ```console userData.nim``` at the installation location for your feta installation. If you used nimble, this would be ```console ~/.nimble/pkgs/feta-CURRENTVERSION/feta/files/userData.nim``` under most Linux distributions.
+If the automatic setup did not work, open up ```console userData.nim``` at the installation location for your feta installation. If you used nimble, this would be ```console ~/.nimble/pkgs/feta-CURRENTVERSION/feta/files/userData.nim``` under most Linux distributions.
 This file should look like this:
 ```Nim
 var userMail* = "" ## Insert your email-adress here
