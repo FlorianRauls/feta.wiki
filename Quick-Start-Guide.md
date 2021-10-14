@@ -58,7 +58,7 @@ var spreadsheet = CREATE_SPREADSHEET:
 `null` is a global variable denoting an empty `Cell`.
 
 Alternatively `SpreadSheets` can be loaded from the following sources:
-`CSV`, `HTML`, `Google Sheets` via:
+`CSV`, `HTML`, `Google Sheets`, `Webcrawl`(from a website) via:
 ```Nim
 var spreadsheet = LOAD:
     SOURCE:
@@ -227,6 +227,7 @@ Load or save through the meta-API. Possible formats are:
 * CSV
 * HTML
 * GoogleSheets
+* Webcrawl (from website; only loading possible; still rather experimental)
 
 Planned but not yet implemented:
 * Excel
