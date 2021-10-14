@@ -12,6 +12,11 @@ nimble install https://github.com/FlorianRauls/feta
 
 3. (Optional) After the installation process is finished, you might need to take extra steps, to use all available functionalities of the FETA language. Since FETA be used as an interface to send e-mails or to load spreadsheets from [[Google Sheets| https://www.google.com/sheets/about/]], some credentials have to be entered, to use these functionalities.
 
+You can run any Nim program, which contains FETA code via:
+```console
+nim c -r -d:ssl yourprogram.nim
+```
+
 ## E-Mail
 ### SMTP-Server
 You need a functioning SMTP-server to send emails via FETA. E.g., gmail allows sending messages via their SMTP-server, after creating an [[app password|https://support.google.com/accounts/answer/185833?hl=en}]].
