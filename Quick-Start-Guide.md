@@ -214,4 +214,4 @@ SENDMAIL:
 ```
 
 # Examples
-[Our tests| (tests)] include some files called `scenario1.nim`-`scenario4.nim`, which highlight how a typical FETA-program should be written. Please note, that `scenario1.nim` is not executable right now, since it relies on Google Sheets. If you want it to work, you need to set up Google Sheets and a Google Sheets-sheet. 
+[Our tests| (https://github.com/FlorianRauls/feta/tree/main/tests)] include some files called `scenario1.nim`-`scenario4.nim`, which highlight how a typical FETA-program should be written. Please note, that `scenario1.nim` is not executable right now, since it relies on Google Sheets. If you want it to work, you need to set up Google Sheets and a Google Sheets-sheet. 
