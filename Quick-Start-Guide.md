@@ -57,6 +57,49 @@ var spreadsheet = CREATE_SPREADSHEET:
 ```
 `null` is a global variable denoting an empty `Cell`.
 
+Alternatively `SpreadSheets` can be loaded from the following sources:
+`CSV`, `HTML`, `Google Sheets` via:
+```Nim
+var spreadsheet = LOAD:
+    SOURCE:
+        "filepath/googlesheetsid"
+```
+
+Saving goes as follows:
+```Nim
+spreadsheet.SAVE:
+    TARGET:
+        "filepath/googlesheetsid"
+```
+
+To get a pretty-print of your `SpreadSheet` use ```SHOW spreadsheet```. You can get string-values from a `SpreadSheet` via ```spreadsheet.AT(index, columnName)```.
+
+A central feature of FETA is the dynamic creation of web server environments. All code that should be executed on a web server has to be placed in an `ONSERVER`-environment like this:
+```Nim
+ONSERVER:
+    code
+```
+A `SERVER` holds two different kinds of `Spreadsheets`. `view` and `form`. While a `view` is only for reading a `SpreadSheet`, a `form` can be edited and send back to the `SERVER`. Syntax for adding a simple form:
+```Nim
+ONSERVER:
+    ADDFORM:
+        SPREADSHEET:
+            spreadsheet
+        AS:
+            name
+        ALLOWEDIT:
+            @[columnName, columnName2]
+        ACCEPTIF:
+            condition (needs to return true/false)   
+        ONACCEPT:
+            code   
+```
+This code will host a form under http://localhost:5000/?id=name, where `column1` and `column2` are editable.
+You can receive every `SpreadSheet` on a `SERVER` via `SERVER[name]`.
+
+`ACCEPTIF` is a function, which decides whether a form entry is valid or not. Code blocks inside the `ACCEPTIF` environment always receive the submitted `SpreadSheet` as the `COOMIT` parameter.
+`ONACCEPT` is a function, which gets executed if `ACCEPTIF` returns true. Code blocks inside the `ONACCEPT` environment always receive the submitted `SpreadSheet` as the `COOMIT` parameter.
+
 # Documentation
 FETA is a domain-specific language, embedded in the Nim programming language. This means, that the FETA language is an interface for an office automation library. Both the interface and the library are written in Nim and are therefore subsets of the Nim programming language.
 This is a list of all FETA-statements and what functionality they are interfacing:
