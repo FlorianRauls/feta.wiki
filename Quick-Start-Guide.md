@@ -100,6 +100,29 @@ You can receive every `SpreadSheet` on a `SERVER` via `SERVER[name]`.
 `ACCEPTIF` is a function, which decides whether a form entry is valid or not. Code blocks inside the `ACCEPTIF` environment always receive the submitted `SpreadSheet` as the `COOMIT` parameter.
 `ONACCEPT` is a function, which gets executed if `ACCEPTIF` returns true. Code blocks inside the `ONACCEPT` environment always receive the submitted `SpreadSheet` as the `COOMIT` parameter.
 
+A `view` can be added to the `SERVER` via:
+```Nim
+ONSERVER:
+    ADDVIEW:
+        SPREADSHEET:
+            spreadsheet
+        AS:
+            name  
+```
+
+Another central component of FETA is the capability of sending emails. To use this feature, you have to enter your user data as described above. You might also need to configure your SMTP-server. If set up correctly, you can send emails like this:
+```Nim
+SENDMAIL:
+    TO:
+        recipient@mail
+    SUBJECT:
+        "subject"
+    TEXT:
+        "text"
+    ATTACHMENT:
+        "filepath"
+```
+
 # Documentation
 FETA is a domain-specific language, embedded in the Nim programming language. This means, that the FETA language is an interface for an office automation library. Both the interface and the library are written in Nim and are therefore subsets of the Nim programming language.
 This is a list of all FETA-statements and what functionality they are interfacing:
