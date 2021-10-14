@@ -43,8 +43,21 @@ Do be careful, that your information is stored in plain text. Keep this file sav
 13. Enter the filename under ```console ~/.nimble/pkgs/feta-CURRENTVERSION/feta/files/userData.nim```
 
 The DSL should now have access to Google Sheets. 
+# Getting Started
+FETAs main datatype is the so called `SpreadSheet`. This holds a sequence of `Row`-objects, which in turn hold a sequence of `Cell`-objects. `SpreadSheet` also has a header, which is also a `Row`.
 
-# Basics
+You can create a `SpreadSheet` via:
+
+```Nim
+var spreadsheet = CREATE_SPREADSHEET:
+    "Header1" | "Header2"
+    "Row1_Value1" | "Row1_Value2"
+    "Row1_Value1" | 14
+    "Row1_Value1" | null
+```
+`null` is a global variable denoting an empty `Cell`.
+
+# Documentation
 FETA is a domain-specific language, embedded in the Nim programming language. This means, that the FETA language is an interface for an office automation library. Both the interface and the library are written in Nim and are therefore subsets of the Nim programming language.
 This is a list of all FETA-statements and what functionality they are interfacing:
 ```
@@ -166,21 +179,14 @@ Executes a left-join of all given spreadsheets on the given column on the spread
 
 
 ```
-spreadsheet.VIEW:
-    ROWS:
-        index1
-        ....
-        indexN
-    COLUMNS:
-       name1
-       ...
-       nameN
+spreadsheet[seq[int], seq[string]]
 ```
 Creates view of spreadsheet, based on the given rows and columns.
 
 ```
 spreadsheet.UPDATE(viewOfSpreadsheet, column)
 ```
+UPDATE is a special function. If `viewOfSpreadsheet` shares columns with `spreadsheet`, it matches rows of both of them. It then proceeds to overwrite values in `spreadsheet` with values from `viewOfSpreadsheet`.
 
 ```
 ONSERVER:
@@ -208,3 +214,4 @@ SENDMAIL:
 ```
 
 # Examples
+[Our tests| (tests)] include some files called `scenario1.nim`-`scenario4.nim`, which highlight how a typical FETA-program should be written. Please note, that `scenario1.nim` is not executable right now, since it relies on Google Sheets. If you want it to work, you need to set up Google Sheets and a Google Sheets-sheet. 
