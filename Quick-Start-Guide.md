@@ -227,12 +227,14 @@ Load or save through the meta-API. Possible formats are:
 * CSV
 * HTML
 * GoogleSheets
-* JSON
 
 Planned but not yet implemented:
 * Excel
 * XML
 * OpenDocument
+
+Indirectly Possible:
+* JSON (read file as string --> parse to SpreadSheet)
 
 __META-API__ has to be substituted by the corresponding format name.
 
