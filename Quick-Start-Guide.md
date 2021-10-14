@@ -12,7 +12,7 @@ nimble install feta
 You need a functioning SMTP-server to send emails via FETA. E.g., gmail allows sending messages via their SMTP-server, after creating an [[app password|https://support.google.com/accounts/answer/185833?hl=en}]].
 
 ### Experimental
-Run ```nim c -r ~/.nimble/pkgs/feta-CURRENTVERSION/setup.nim```. This walks you through the setup process.
+Run ```nim c -r ~/.nimble/pkgs/feta-CURRENTVERSION/feta/setup.nim```. This walks you through the setup process.
 
 ### Conventional
 If the automatic setup did not work, open up ```console userData.nim``` at the installation location for your feta installation. If you used nimble, this would be ```console ~/.nimble/pkgs/feta-CURRENTVERSION/feta/files/userData.nim``` under most Linux distributions.
