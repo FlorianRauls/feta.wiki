@@ -1,1 +1,0 @@
-This section should help developers, who want to contribute to FETA's development.
