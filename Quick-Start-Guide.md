@@ -123,7 +123,11 @@ SENDMAIL:
         "filepath"
 ```
 
+# Examples
+[[Our tests | https://github.com/FlorianRauls/feta/tree/main/tests]] include some files called `scenario1.nim`-`scenario4.nim`, which highlight how a typical FETA-program should be written. Please note, that `scenario1.nim` is not executable right now, since it relies on Google Sheets. If you want it to work, you need to set up Google Sheets and a Google Sheets-sheet. 
+
 # Documentation
+Detailed documentation can be found [[here|https://github.com/FlorianRauls/feta/tree/main/htmldocs]].
 FETA is a domain-specific language, embedded in the Nim programming language. This means, that the FETA language is an interface for an office automation library. Both the interface and the library are written in Nim and are therefore subsets of the Nim programming language.
 This is a list of all FETA-statements and what functionality they are interfacing:
 ```
@@ -278,6 +282,3 @@ SENDMAIL:
     ATTACHEMENT:
        path_to_file
 ```
-
-# Examples
-[[Our tests | https://github.com/FlorianRauls/feta/tree/main/tests]] include some files called `scenario1.nim`-`scenario4.nim`, which highlight how a typical FETA-program should be written. Please note, that `scenario1.nim` is not executable right now, since it relies on Google Sheets. If you want it to work, you need to set up Google Sheets and a Google Sheets-sheet. 
